@@ -1,0 +1,5 @@
+User submits a long url, system returns a shorter url 
+When user searches for that shorter url, system accesses the long url
+
+CORE FUNCTIONALITIES:
+- 
